@@ -159,26 +159,44 @@ input {
   line-height: 1.2;
 }
 
-.coordinate-readout {
+.coordinate-readout,
+.tech-list {
   display: grid;
   gap: 10px;
   margin: 0;
   font-family: Arial, sans-serif;
 }
 
-.coordinate-readout div {
+.coordinate-readout div,
+.tech-list div {
   display: grid;
   grid-template-columns: 110px minmax(0, 1fr);
   gap: 10px;
 }
 
-.coordinate-readout dt {
+.coordinate-readout dt,
+.tech-list dt {
   color: var(--muted);
 }
 
-.coordinate-readout dd {
+.coordinate-readout dd,
+.tech-list dd {
   margin: 0;
   font-weight: 700;
+}
+
+.panel-note {
+  margin: 0;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.panel-note code {
+  color: var(--accent-strong);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
 }
 
 .table-wrap {

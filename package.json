@@ -1,0 +1,20 @@
+{
+  "name": "projection-3d-2d-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo JavaScript thuan cho bai toan chieu nguoc tu anh 2D sang mat phang 3D bang homography.",
+  "type": "commonjs",
+  "scripts": {
+    "check": "node --check js/projection.js && node --check js/app.js"
+  },
+  "keywords": [
+    "computer-graphics",
+    "homography",
+    "projection",
+    "canvas",
+    "javascript"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {},
+  "devDependencies": {}
+}
