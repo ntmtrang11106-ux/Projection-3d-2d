@@ -49,4 +49,4 @@ Khi hoàn thành phần việc:
 - Ảnh chụp `git log --oneline --graph --all`.
 - Ảnh chụp tab Contributors trên GitHub.
 - Ảnh chụp Pull Request hoặc danh sách branch.
-- Bảng phân công trong `CONTRIBUTORS.md`.
+- Bảng phân công thành viên trong báo cáo hoặc phần mô tả repository.

@@ -72,8 +72,6 @@ node --check js/app.js
 │   ├── app.js
 │   └── projection.js
 ├── .gitignore
-├── CONTRIBUTING.md
-├── CONTRIBUTORS.md
 ├── index.html
 ├── package.json
 ├── README.md
@@ -114,11 +112,9 @@ Các hàm chính:
 
 Repo đã chuẩn bị các file phục vụ làm nhóm:
 
-- `CONTRIBUTORS.md`: điền danh sách thành viên, MSSV, vai trò và minh chứng commit.
-- `CONTRIBUTING.md`: quy trình branch, commit, kiểm tra trước khi nộp.
 - `docs/team-workflow.md`: hướng dẫn quy trình làm việc nhóm bằng Git.
 - `docs/git-evidence.md`: các lệnh và minh chứng Git nên đưa vào báo cáo.
 - `docs/demo-checklist.md`: checklist kiểm thử demo trước khi nộp.
 - `.github/pull_request_template.md`: mẫu Pull Request khi làm việc trên GitHub.
 
-Để có minh chứng làm nhóm thật, mỗi thành viên nên tự tạo branch, commit phần việc của mình và push lên GitHub.
+Để có minh chứng làm nhóm thật, mỗi thành viên nên tự tạo branch, commit phần việc của mình và push lên GitHub. Phân công thành viên nên được ghi trực tiếp trong báo cáo hoặc trên phần mô tả repository.

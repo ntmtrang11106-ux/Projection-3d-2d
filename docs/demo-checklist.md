@@ -30,4 +30,4 @@ Dùng checklist này trước khi chụp hình minh chứng hoặc nộp bài.
 - [ ] `git status` sạch trước khi nộp.
 - [ ] Mỗi thành viên có commit riêng.
 - [ ] README mô tả đúng công nghệ sử dụng.
-- [ ] CONTRIBUTORS đã điền tên, MSSV, vai trò.
+- [ ] Báo cáo hoặc GitHub repository có bảng phân công thành viên.
