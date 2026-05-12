@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>projection-3d-2d Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>projection-3d-2d Demo</h1>
+      <p>
+        <a href="#" aria-label="projection-3d-2d">projection-3d-2d</a>
+        là demo JavaScript thuần chuyển đổi tọa độ ảnh 2D và tọa độ mặt phẳng
+        3D bằng phép chiếu phối cảnh.
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="viewer-section" aria-label="Khu vực demo phép chiếu">
+        <div class="toolbar" aria-label="Công cụ">
+          <label class="file-button">
+            <input id="imageInput" type="file" accept="image/*" />
+            Chọn ảnh
+          </label>
+          <button id="toggleGrid" type="button" aria-pressed="true">Ẩn lưới</button>
+          <button id="editMode" type="button" aria-pressed="false">Hiệu chỉnh điểm</button>
+          <button id="resetPoints" type="button">Khôi phục mẫu</button>
+        </div>
+
+        <div class="canvas-shell">
+          <canvas id="projectionCanvas" aria-label="Ảnh demo có lưới phối cảnh"></canvas>
+          <div id="coordinateLabel" class="coordinate-label" hidden>X: 0.0 m, Y: 0.0 m</div>
+        </div>
+      </section>
+
+      <aside class="control-panel" aria-label="Thông số hiệu chỉnh">
+        <section>
+          <h2>Tọa độ hiện tại</h2>
+          <dl class="coordinate-readout">
+            <div>
+              <dt>Chuột</dt>
+              <dd id="hoverReadout">--</dd>
+            </div>
+            <div>
+              <dt>Click gần nhất</dt>
+              <dd id="clickReadout">--</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section>
+          <h2>4 điểm chuẩn</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Điểm</th>
+                  <th>Ảnh x</th>
+                  <th>Ảnh y</th>
+                  <th>X m</th>
+                  <th>Y m</th>
+                </tr>
+              </thead>
+              <tbody id="pointsTable"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2>Ma trận H</h2>
+          <pre id="matrixOutput" class="matrix-output"></pre>
+        </section>
+      </aside>
+    </main>
+
+    <script src="js/projection.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
