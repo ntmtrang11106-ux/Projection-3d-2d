@@ -23,7 +23,7 @@ report_rendered/
 report_figures/
 
 # Paused report draft artifacts
-BaoCao_Projection_3D_2D_Demo.docx
+/BaoCao_Projection_3D_2D_Demo.docx
 tools/build_report.py
 
 # Office temporary lock files
